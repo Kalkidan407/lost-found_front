@@ -1,6 +1,26 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
 export default function Home() {
+  
+   const items = [
+  {
+    id: 1,
+    title: "Wallet",
+    description: "Black leather wallet",
+    location: "AAU Campus",
+    status:"LOST"
+  },
+  {
+    id: 2,
+    title: "Phone",
+    description: "iPhone 13 Pro",
+    location: "Bole",
+  },
+];
+
+
+
+
   return (
  
     <div className="flex flex-col min-h-screen bg-white text-black">
@@ -50,57 +70,25 @@ export default function Home() {
            
             <input type="text" className="border border-black rounded px-2 py-1 h-9 w-64 bg-white" placeholder="What did you lose?" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-                <Card className="max-w-sm border border-gray-300 rounded-lg shadow-sm">
-      <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
-        <CardDescription>
-          Track progress and recent activity for your Next.js app.
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        Your design system is ready. Start building your next component.
-      </CardContent>
-    </Card>
-
-               <Card className="max-w-sm border border-gray-300 rounded-lg shadow-sm">
-      <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
-        <CardDescription>
-          Track progress and recent activity for your Next.js app.
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        Your design system is ready. Start building your next component.
-      </CardContent>
-    </Card>
-
-               <Card className="max-w-sm border border-gray-300 rounded-lg shadow-sm">
-      <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
-        <CardDescription>
-          Track progress and recent activity for your Next.js app.
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        Your design system is ready. Start building your next component.
-      </CardContent>
-    </Card>
-               <Card className="max-w-sm border border-gray-300 rounded-lg shadow-sm">
-      <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
-        <CardDescription>
-          Track progress and recent activity for your Next.js app.
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        Your design system is ready. Start building your next component.
-      </CardContent>
-    </Card>
-
-            </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
 
 
+        {items.map( (item) => (
+          <Card key={item.id} className="max-w-sm border border-gray-300  rounded-lg shadow-sm">
+            <CardHeader>
+              <CardTitle>{item.title}</CardTitle>
+              <CardDescription>{item.description}</CardDescription>
+            </CardHeader>
+            <CardContent>
+              Location: {item.location} <br />
+              Status: {item.status || "FOUND"}
+            </CardContent>
+          </Card>
+        ))}
+        
+
+
+        </div>
 
           </div>
 
@@ -108,8 +96,22 @@ export default function Home() {
       </main>
 
       <footer className="bg-black text-white py-8 text-center w-full">
-        <div>
-           This is footer.
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 justify-center  text-gray-400 text-sm">
+           <div className="c">
+          Email: lost&found@gmail.com
+           </div>
+          <div className="c">
+         Phone: +251 970 863 027
+
+          </div>
+
+
+
+        </div>
+
+        <div className="border-t border-gray-700 mt-4 pt-4 text-sm text-gray-400">
+           Made with 🧡 by Kal 
         </div>
       </footer>
 
