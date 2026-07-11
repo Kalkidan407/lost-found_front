@@ -19,8 +19,6 @@ export default function Home() {
 ];
 
 
-
-
   return (
  
     <div className="flex flex-col min-h-screen bg-white text-black">
@@ -68,11 +66,9 @@ export default function Home() {
 
           <div className="w-full p-6  flex flex-col rounded-lg gap-12">
            
-            <input type="text" className="border border-black rounded px-2 py-1 h-9 w-64 bg-white" placeholder="What did you lose?" />
+            <input type="text" className="border   border-black rounded px-2 py-1 h-9 w-64 bg-white" placeholder="What did you lose?" />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-
-
         {items.map( (item) => (
           <Card key={item.id} className="max-w-sm border border-gray-300  rounded-lg shadow-sm">
             <CardHeader>
@@ -85,14 +81,12 @@ export default function Home() {
             </CardContent>
           </Card>
         ))}
-        
-
-
         </div>
 
           </div>
 
         </div> 
+
       </main>
 
       <footer className="bg-black text-white py-8 text-center w-full">
