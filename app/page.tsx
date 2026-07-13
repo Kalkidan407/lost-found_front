@@ -58,8 +58,8 @@ const router = useRouter();
           <div>Found</div>
         </div>
         <div className="flex gap-2">
-          <button className=" text-black px-4 py-2 rounded-md text-sm">Login</button>
-          <button className="border-2bg-black  bg-black font-semibold text-white   px-4 py-2 rounded-md text-sm"  onClick={() => router.push("././signup")}>Sign Up</button>
+          <button className=" text-black px-4 py-2 rounded-md text-sm hover:bg-gray-600 hover:text-white" onClick={() => router.push("././login")}>Login</button>
+          <button className="border-2bg-black hover:bg-gray-700 bg-black font-semibold text-white   px-4 py-2 rounded-md text-sm"  onClick={() => router.push("././signup")}>Sign Up</button>
         </div>
       </nav>
 
@@ -73,8 +73,8 @@ const router = useRouter();
               Found something? Report it. Lost something? Find it. Our AI-powered verification system ensures secure and trustworthy handovers.
             </p>
             <div className="gap-4 flex flex-row w-full justify-center mt-4">
-              <button className="bg-black text-white px-6 py-3 rounded-md font-medium">Get started free</button>
-              <button className="border border-black text-black px-6 py-3 rounded-md font-medium">Learn more</button>
+              <button className="bg-black text-white px-6 py-3 rounded-md font-medium hover:bg-gray-800" onClick={() => router.push("././signup")}>Get started free</button>
+              <button className="border border-black text-black px-6 py-3 rounded-md font-medium hover:bg-gray-800 hover:text-white">Learn more</button>
             </div>
           </div>
      <div className="w-full p-6  flex flex-col rounded-lg gap-12">

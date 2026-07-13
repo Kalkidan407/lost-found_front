@@ -1,13 +1,13 @@
-import { SignupForm } from '@/components/signup-form';
+import { GalleryVerticalEnd } from "lucide-react"
 
+import { SignupForm } from "@/components/signup-form"
 
-const page = () => {
+export default function page() {
   return (
-    <div className='bg-amber-200'>
-  <SignupForm className=" border-0 border-gray-300 bg-amber-600" />
-
+   <div className="flex min-h-svh flex-col items-center justify-center bg-muted p-6 md:p-10">
+      <div className="w-full max-w-sm md:max-w-4xl">
+        <SignupForm />
+      </div>
     </div>
   )
 }
-
-export default page;
